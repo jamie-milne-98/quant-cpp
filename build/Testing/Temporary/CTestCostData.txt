@@ -1,3 +1,0 @@
-Stats.MeanOfSimpleVector 1 0.0274818
-Stats.MeanOfEmptyThrows 1 0.0272965
----
