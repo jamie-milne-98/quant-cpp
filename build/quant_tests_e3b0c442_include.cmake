@@ -1,0 +1,5 @@
+if(EXISTS "/Users/Jamie/Documents/Coding/quant-cpp/build/quant_tests_e3b0c442_tests.cmake")
+  include("/Users/Jamie/Documents/Coding/quant-cpp/build/quant_tests_e3b0c442_tests.cmake")
+else()
+  add_test(quant_tests_NOT_BUILT quant_tests_NOT_BUILT)
+endif()

@@ -1,0 +1,57 @@
+Start testing: Dec 17 20:15 GMT
+----------------------------------------------------------
+1/2 Testing: Stats.MeanOfSimpleVector
+1/2 Test: Stats.MeanOfSimpleVector
+Command: "/Users/Jamie/Documents/Coding/quant-cpp/build/quant_tests" "--gtest_filter=Stats.MeanOfSimpleVector" "--gtest_also_run_disabled_tests"
+Directory: /Users/Jamie/Documents/Coding/quant-cpp/build
+"Stats.MeanOfSimpleVector" start time: Dec 17 20:15 GMT
+Output:
+----------------------------------------------------------
+Running main() from /Users/Jamie/Documents/Coding/quant-cpp/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Stats.MeanOfSimpleVector
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Stats
+[ RUN      ] Stats.MeanOfSimpleVector
+[       OK ] Stats.MeanOfSimpleVector (0 ms)
+[----------] 1 test from Stats (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.03 sec
+----------------------------------------------------------
+Test Passed.
+"Stats.MeanOfSimpleVector" end time: Dec 17 20:15 GMT
+"Stats.MeanOfSimpleVector" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/2 Testing: Stats.MeanOfEmptyThrows
+2/2 Test: Stats.MeanOfEmptyThrows
+Command: "/Users/Jamie/Documents/Coding/quant-cpp/build/quant_tests" "--gtest_filter=Stats.MeanOfEmptyThrows" "--gtest_also_run_disabled_tests"
+Directory: /Users/Jamie/Documents/Coding/quant-cpp/build
+"Stats.MeanOfEmptyThrows" start time: Dec 17 20:15 GMT
+Output:
+----------------------------------------------------------
+Running main() from /Users/Jamie/Documents/Coding/quant-cpp/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Stats.MeanOfEmptyThrows
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Stats
+[ RUN      ] Stats.MeanOfEmptyThrows
+[       OK ] Stats.MeanOfEmptyThrows (0 ms)
+[----------] 1 test from Stats (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.03 sec
+----------------------------------------------------------
+Test Passed.
+"Stats.MeanOfEmptyThrows" end time: Dec 17 20:15 GMT
+"Stats.MeanOfEmptyThrows" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Dec 17 20:15 GMT
